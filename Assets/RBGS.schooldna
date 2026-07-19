@@ -1,0 +1,49 @@
+SchoolIdentityPackage:
+  version: 1.0
+
+  school:
+    name: RB Grammar School
+    tagline: "Where Learning Begins"
+    recognition: "Recognised by Govt. of (T.S)"
+
+  address:
+    line1: "18-12-418/D/73"
+    locality: "Hafiz Baba Nagar"
+    area: "Chandrayangutta"
+    city: "Hyderabad"
+    state: "Telangana"
+    country: "India"
+    pincode: "500058"
+
+  contact:
+    phone1: "8575999979"
+    phone2: "7032464247"
+
+  branding:
+    primaryColor: "#2F3FAF"
+    secondaryColor: "#D62828"
+    accentColor: "#FFFFFF"
+
+  logo:
+    type: "PNG"
+    source: "logo.png"
+
+  assets:
+    loginBackground: "children.png"
+    marketingImage: "dress.png"
+
+  print:
+    headerStyle: "Modern Ribbon"
+    logoPosition: "Left"
+    schoolNamePosition: "Center"
+    taglinePosition: "Below School Name"
+
+  dashboard:
+    welcomeMessage: "Welcome to RB Grammar School"
+
+  identity:
+    shortName: "RBGS"
+    organizationType: "English Medium School"
+
+  status:
+    active: true

@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/settings.json
+
+# User-specific files
+*.user
+*.suo
+
+# Test results
+TestResults/
+
+# Logs
+Logs/
+
+# Temporary files
+*.tmp
+*.cache
+
+# NuGet
+packages/
+
+# AI generated build artifacts (if any)
+artifacts/
